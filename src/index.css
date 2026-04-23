@@ -1,0 +1,13 @@
+:root {
+	font-family: Arial, Helvetica, sans-serif;
+	background: #f6c9d6;
+	color: #000;
+}
+
+body {
+	margin: 0;
+}
+
+#root {
+	min-height: 100vh;
+}
